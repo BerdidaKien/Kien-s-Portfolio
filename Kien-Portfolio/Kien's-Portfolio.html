@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kien Dinoy Berdida — Full-Stack Developer &amp; IT Student</title>
+
+  <!-- Google Fonts: Fraunces (editorial serif), Plus Jakarta Sans (clean sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Coffee Pour Intro Overlay -->
+<div class="coffee-intro" id="coffeeIntro" aria-label="Welcome intro">
+  <div class="pour-stage">
+    <h1 class="pour-name">
+      Kien
+      <span class="pour-last" data-text="Berdida.">Berdida.
+        <!-- Cup tips over the last name; the stream falls from its lip -->
+        <span class="pour-cup" aria-hidden="true">
+          <svg viewBox="0 0 64 48" fill="none">
+            <path d="M46 14h4a8 8 0 0 1 0 16h-4" stroke="#7a3500" stroke-width="4" stroke-linecap="round" />
+            <path d="M10 10h36v18c0 9-7 14-18 14s-18-5-18-14V10Z" fill="#fff7e8" stroke="#7a3500" stroke-width="4" stroke-linejoin="round" />
+            <ellipse cx="28" cy="11" rx="14" ry="3.5" fill="#7a3500" />
+          </svg>
+        </span>
+        <span class="pour-stream" aria-hidden="true"></span>
+      </span>
+    </h1>
+    <p class="pour-sub">Full-Stack Developer &bull; Cebu</p>
+  </div>
+
+  <button type="button" class="intro-skip" id="introSkip">Skip &rarr;</button>
+</div>
+
+
+  <!-- Sticky Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#about" class="brand" aria-label="Kien Berdida Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+            <line x1="6" y1="2" x2="6" y2="4" />
+            <line x1="10" y1="2" x2="10" y2="4" />
+            <line x1="14" y1="2" x2="14" y2="4" />
+          </svg>
+        </span>
+        Kien Berdida<span class="brand-dot">.</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#credentials">Credentials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-label="Toggle menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#credentials" class="mobile-link">Credentials</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / About Section -->
+    <section id="about" class="hero">
+      <div class="container">
+        <div class="hero-card reveal">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for Internships &amp; Junior Roles
+          </div>
+          <h1>Full-Stack Developer &amp; IT Student in <em>Cebu</em>.</h1>
+          <p class="hero-bio">
+            I’m <strong>Kien Dinoy Berdida</strong>, a BS Information Technology student (2023–2027) at the University of Cebu – Main Campus. I build practical web applications using <strong>ASP.NET Core</strong>, <strong>React</strong>, <strong>TypeScript</strong>, <strong>PHP</strong>, and relational databases (<strong>PostgreSQL</strong>, <strong>SQL Server</strong>, and <strong>MySQL</strong>).
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View / Download CV</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Strip / Skills Section -->
+    <section id="skills" class="section" style="padding-top: 12px;">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Toolbox</span>
+          <h2 class="section-title">Tech Stack &amp; Tools</h2>
+          <p class="section-subtitle">Technologies I regularly use across coursework, capstone systems, and personal builds.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3><span></span>Languages &amp; Frameworks</h3>
+            <div class="pill-group">
+              <span class="pill">C#</span>
+              <span class="pill">ASP.NET Core MVC &amp; Web API</span>
+              <span class="pill">PHP</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">TypeScript</span>
+              <span class="pill">React</span>
+              <span class="pill">HTML5</span>
+              <span class="pill">CSS3</span>
+              <span class="pill">Bootstrap</span>
+              <span class="pill">Node.js</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3><span></span>Databases</h3>
+            <div class="pill-group">
+              <span class="pill">PostgreSQL</span>
+              <span class="pill">SQL Server</span>
+              <span class="pill">MySQL</span>
+              <span class="pill">Supabase</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <h3><span></span>Tools &amp; Platforms</h3>
+            <div class="pill-group">
+              <span class="pill">Visual Studio</span>
+              <span class="pill">VS Code</span>
+              <span class="pill">SSMS</span>
+              <span class="pill">Git</span>
+              <span class="pill">GitHub</span>
+              <span class="pill">XAMPP</span>
+              <span class="pill">Postman</span>
+              <span class="pill">Figma</span>
+              <span class="pill">Canva</span>
+              <span class="pill">Gemini API</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Selected Work</span>
+          <h2 class="section-title">Projects &amp; Contributions</h2>
+          <p class="section-subtitle">Filter by stack or open any card to inspect the full overview and my specific engineering contributions.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="dotnet">ASP.NET Core</button>
+          <button type="button" class="filter-btn" data-filter="php">PHP / Supabase</button>
+          <button type="button" class="filter-btn" data-filter="fullstack">Full-Stack</button>
+          <button type="button" class="filter-btn" data-filter="product">Product / Startup</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Timeline -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Journey</span>
+          <h2 class="section-title">Experience &amp; Education</h2>
+          <p class="section-subtitle">Work history and academic milestones leading up to graduation in 2027.</p>
+        </div>
+
+        <div class="timeline-wrapper reveal">
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-head">
+                <h3>IntouchCX</h3>
+                <span class="timeline-date">Aug 2026 – Nov 2026</span>
+              </div>
+              <div class="timeline-role">Customer Service &amp; Technical Support Representative — College Board Account</div>
+              <p class="timeline-desc">
+                Assisted users with account access, authentication, verification, and platform navigation while applying business rules, data privacy, and security procedures.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-head">
+                <h3>Foundever</h3>
+                <span class="timeline-date">Jul 2024 – Jul 2026</span>
+              </div>
+              <div class="timeline-role">Technical Support Representative (Verizon Account)</div>
+              <p class="timeline-desc">
+                Handled 20+ mobile device and telecommunications troubleshooting calls daily; served repeatedly as acting Team Lead for new-hire onboarding cohorts.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-head">
+                <h3>University of Cebu – Main Campus</h3>
+                <span class="timeline-date">2023 – 2027</span>
+              </div>
+              <div class="timeline-role">Bachelor of Science in Information Technology</div>
+              <p class="timeline-desc">
+                Focused on full-stack web application development, relational database design, RESTful APIs, and collaborative software engineering.
+              </p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-dot" aria-hidden="true"></span>
+              <div class="timeline-head">
+                <h3>University of Cebu – Maritime Education and Training Center</h3>
+                <span class="timeline-date">Graduated 2023</span>
+              </div>
+              <div class="timeline-role">Senior High School</div>
+              <p class="timeline-desc">
+                Graduated With High Honors • Math Club Vice President • Best in Research.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Credentials & Achievements -->
+    <section id="credentials" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Recognition</span>
+          <h2 class="section-title">Credentials &amp; Achievements</h2>
+          <p class="section-subtitle">Certifications, training completions, and scouting honors.</p>
+        </div>
+
+        <div class="credentials-grid">
+          <div class="credential-card reveal">
+            <div class="credential-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <div>
+              <h3>PhilNITS FE (AM Passer)</h3>
+              <div class="credential-meta">October 2026</div>
+              <p class="credential-desc">Fundamental Information Technology Engineer Examination, Morning Session.</p>
+            </div>
+          </div>
+
+          <div class="credential-card reveal">
+            <div class="credential-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2 2 7l10 5 10-5-10-5Z" />
+                <path d="m2 17 10 5 10-5" />
+                <path d="m2 12 10 5 10-5" />
+              </svg>
+            </div>
+            <div>
+              <h3>TOPCIT Level 3 Competent Award</h3>
+              <div class="credential-meta">July 2026</div>
+              <p class="credential-desc">Test of Practical Competency in IT covering software development, databases, and systems.</p>
+            </div>
+          </div>
+
+          <div class="credential-card reveal">
+            <div class="credential-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <line x1="7" y1="8" x2="17" y2="8" />
+                <line x1="7" y1="12" x2="17" y2="12" />
+                <line x1="7" y1="16" x2="12" y2="16" />
+              </svg>
+            </div>
+            <div>
+              <h3>Alliance Jumpstart Training Program</h3>
+              <div class="credential-meta">Aug – Dec 2026</div>
+              <p class="credential-desc">Certificate of Completion — served as Technology Leader &amp; Lead Programmer for TiaC.</p>
+            </div>
+          </div>
+
+          <div class="credential-card reveal">
+            <div class="credential-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </div>
+            <div>
+              <h3>Scouting Honors</h3>
+              <div class="credential-meta">Leadership &amp; Service</div>
+              <p class="credential-desc">Eagle Scout Award • Messenger of Peace Award • World Scout Environment Programme Award.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Let’s Talk</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-subtitle">Pull up a chair—I’m open to internships, junior full-stack roles, and thoughtful collaborations.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <h3>Direct Contact</h3>
+            <p>Based in Cebu, Philippines. Copy my email directly, grab my CV, or connect on GitHub and LinkedIn.</p>
+
+            <div class="email-box">
+              <span class="email-address" id="emailText">Kien.berdida@gmail.com</span>
+              <button type="button" class="copy-btn" id="copyEmailBtn">Copy Email</button>
+            </div>
+
+            <div class="social-row">
+              <a href="https://github.com/BerdidaKien" target="_blank" rel="noopener noreferrer" class="social-link">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/kien-berdida-91b7b0411" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn ↗</a>
+              <a href="resume.pdf" download class="social-link">Resume ↓</a>
+            </div>
+          </div>
+
+          <form class="contact-card reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="contactName">Name</label>
+              <input type="text" id="contactName" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" placeholder="Tell me about the role, project, or idea..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>&copy; 2026 Kien Dinoy Berdida. Built with HTML, CSS &amp; vanilla JavaScript.</div>
+      <div class="footer-links">
+        <a href="https://github.com/BerdidaKien" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/kien-berdida-91b7b0411" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        <a href="#about">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detailed Project Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <div class="modal-top">
+        <span class="role-badge" id="modalRole"></span>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <h3 id="modalTitle"></h3>
+      <div class="modal-subtitle" id="modalYear"></div>
+
+      <div class="modal-section">
+        <h4>Tech Stack</h4>
+        <div class="project-tags" id="modalTags" style="margin-bottom: 0;"></div>
+      </div>
+
+      <div class="modal-section">
+        <h4>Project Overview</h4>
+        <p id="modalOverview"></p>
+      </div>
+
+      <div class="modal-section" id="modalEvolutionWrapper" style="display: none;">
+        <h4>Evolution / Context</h4>
+        <div class="evolution-note" id="modalEvolution"></div>
+      </div>
+
+      <div class="modal-section" style="margin-bottom: 0;">
+        <h4>My Contributions</h4>
+        <ul class="contributions-list" id="modalContributions"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard!</div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* =========================================
+         PROJECTS DATA (6 Projects with Rich Details)
+         ========================================= */
+      const PROJECTS = [
+        {
+          id: 'pantre',
+          title: 'Pantré',
+          year: 'Oct 2026 – Present',
+          role: 'Full-Stack Developer',
+          categories: ['fullstack', 'dotnet'],
+          summary: 'Household inventory and meal-planning web app built with ASP.NET Core Web API, SQL Server, and React TypeScript (Vite).',
+          tags: ['C#', 'ASP.NET Core Web API', 'SQL Server', 'React', 'TypeScript', 'Vite'],
+          overview: 'Household inventory and meal-planning web application that helps track food, medication, and hygiene stock alongside nutrition-aligned recipe ideas and automated grocery list compilation.',
+          evolution: 'Pantré is the evolved, rebuilt successor to SangkApp (an earlier PHP & MySQL recipe web app from August 2026), re-architected into a modern decoupled API + SPA stack.',
+          contributions: [
+            'Designed RESTful CRUD endpoints, relational database structures, and automated ingredient deduction logic.',
+            'Implemented low-stock and expiration alerts to improve inventory tracking and management.',
+            'Established consistent data contracts between the backend API and frontend through TypeScript interfaces.',
+            'Architected the transition from the earlier SangkApp prototype into a modern decoupled API + SPA stack.'
+          ]
+        },
+        {
+          id: 'paradahan',
+          title: 'ParaDahan',
+          year: 'May–Dec 2026',
+          role: 'Database Designer & Lead Programmer',
+          categories: ['php', 'fullstack'],
+          summary: 'IT Capstone peer-to-peer micro-space parking platform in Cebu City built with PHP, CSS, and PostgreSQL on Supabase.',
+          tags: ['PHP', 'CSS', 'PostgreSQL', 'Supabase', 'GitHub'],
+          overview: 'IT Capstone Project: a peer-to-peer micro-space parking platform designed for Cebu City drivers and space owners, built with PHP, CSS, and PostgreSQL hosted on Supabase.',
+          evolution: null,
+          contributions: [
+            'Migrated the database infrastructure from Aiven to Supabase (PostgreSQL) and designed the normalized schema.',
+            'Implemented recoverable account deactivation (replacing permanent deletion so users can restore accounts).',
+            'Engineered open-time parking session booking logic where payments are settled strictly after booking completion.',
+            'Maintained data integrity through structured database relationships and application-level business rules.'
+          ]
+        },
+        {
+          id: 'tiac',
+          title: 'TiaC',
+          year: 'Aug–Dec 2026',
+          role: 'Technology Leader & Lead Programmer',
+          categories: ['dotnet', 'fullstack'],
+          summary: 'Campus equipment borrowing and reservation system built during the Alliance Jumpstart Training Program.',
+          tags: ['C#', 'ASP.NET Core MVC', 'SQL Server', 'HTML5', 'Bootstrap'],
+          overview: 'Campus equipment borrowing and reservation system developed during the Alliance Jumpstart Training Program using Multi-Staged MVC, C#, SQL Server, HTML5, and Bootstrap.',
+          evolution: null,
+          contributions: [
+            'Led technical architecture and full-stack development across multi-staged MVC workflows.',
+            'Developed borrowing workflows with custodian approval, equipment tracking, and inventory reporting.',
+            'Designed relational database structures and role-based access controls for student, custodian, and administrator accounts.',
+            'Translated institutional borrowing policies into application features and structured business logic.'
+          ]
+        },
+        {
+          id: 'librarysystemmvc',
+          title: 'LibrarySystemMvc',
+          year: 'Dec 2026',
+          role: 'Solo Full-Stack Developer',
+          categories: ['dotnet'],
+          summary: 'Full-stack ASP.NET Core MVC and RESTful Web API app backed by Microsoft SQL Server for library records and borrowing.',
+          tags: ['ASP.NET Core MVC', 'Web API', 'SQL Server', 'EF Core'],
+          overview: 'Full-stack ASP.NET Core MVC and RESTful Web API application backed by Microsoft SQL Server for managing books, authors, students, and borrowing records.',
+          evolution: null,
+          contributions: [
+            'Built dual MVC views and RESTful API endpoints for full CRUD operations across books, authors, students, and borrow transactions.',
+            'Designed SQL Server tables and relationships with Entity Framework Core.',
+            'Implemented server-side validation and clean separation between data access and presentation layers.'
+          ]
+        },
+        {
+          id: 'evently',
+          title: 'Evently',
+          year: 'Apr–May 2026',
+          role: 'Co-Developer',
+          categories: ['dotnet', 'fullstack'],
+          summary: 'Collaborative event management and attendance web app built with ASP.NET Core MVC, Entity Framework Core, and PostgreSQL.',
+          tags: ['ASP.NET Core MVC', 'EF Core', 'PostgreSQL', 'Supabase'],
+          overview: 'Collaborative event management and attendance web application built for a laboratory class using ASP.NET Core MVC, Entity Framework Core, and PostgreSQL (Supabase).',
+          evolution: null,
+          contributions: [
+            'Collaborated via GitHub on MVC controllers, views, and attendance tracking workflows.',
+            'Configured Entity Framework Core models and PostgreSQL database connectivity.',
+            'Helped build event registration, scheduling, and participant management features.'
+          ]
+        },
+        {
+          id: 'dwellr',
+          title: 'Dwellr',
+          year: 'FRELEAN Course',
+          role: 'Startup Team Member / Product & Market Validation',
+          categories: ['product'],
+          summary: 'Peer-to-peer rental platform startup project developed for the FRELEAN academic entrepreneurship course.',
+          tags: ['Product Strategy', 'Market Validation', 'Marketing Plan', 'Startup'],
+          overview: 'Peer-to-peer rental platform startup project developed for the FRELEAN academic entrepreneurship course, focused on validating user needs and go-to-market readiness.',
+          evolution: null,
+          contributions: [
+            'Defined the core peer-to-peer rental platform concept and value proposition.',
+            'Updated and maintained the market validation workbook with customer feedback and assumptions.',
+            'Drafted the marketing plan detailing target segments, positioning, and go-to-market channels.'
+          ]
+        }
+      ];
+
+      /* =========================================
+         NAVBAR, MOBILE MENU & ACTIVE LINK HIGHLIGHT
+         ========================================= */
+      const navbar = document.getElementById('navbar');
+      const mobileToggle = document.getElementById('mobileToggle');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const navLinks = document.querySelectorAll('.nav-links a');
+
+      window.addEventListener('scroll', function () {
+        navbar.classList.toggle('scrolled', window.scrollY > 10);
+      });
+
+      mobileToggle.addEventListener('click', function () {
+        const isOpen = mobileMenu.classList.toggle('open');
+        mobileToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      document.querySelectorAll('.mobile-link').forEach(function (link) {
+        link.addEventListener('click', function () {
+          mobileMenu.classList.remove('open');
+          mobileToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      /* =========================================
+         SCROLL REVEAL (Fade/Glide In & Out on Scroll)
+         ========================================= */
+      const revealObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+            } else {
+              // Remove when scrolled out so it animates again when scrolling back up or down
+              entry.target.classList.remove('is-visible');
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      );
+
+      function observeReveals() {
+        document.querySelectorAll('.reveal').forEach(function (el) {
+          revealObserver.observe(el);
+        });
+      }
+
+      /* Active nav link tracker */
+      const sectionObserver = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute('id');
+              navLinks.forEach(function (link) {
+                link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+              });
+            }
+          });
+        },
+        { rootMargin: '-35% 0px -55% 0px' }
+      );
+
+      document.querySelectorAll('main section[id]').forEach(function (sec) {
+        sectionObserver.observe(sec);
+      });
+
+      /* =========================================
+         PROJECTS RENDER & CATEGORY FILTERS
+         ========================================= */
+      const projectsGrid = document.getElementById('projectsGrid');
+      const filterButtons = document.querySelectorAll('.filter-btn');
+
+      function renderProjects(filter) {
+        const list = filter === 'all'
+          ? PROJECTS
+          : PROJECTS.filter(function (p) { return p.categories.indexOf(filter) !== -1; });
+
+        projectsGrid.innerHTML = list.map(function (project) {
+          const tagsHtml = project.tags.slice(0, 4).map(function (t) {
+            return '<span class="tag">' + t + '</span>';
+          }).join('');
+
+          return (
+            '<article class="project-card reveal">' +
+              '<div>' +
+                '<div class="project-meta">' +
+                  '<span class="role-badge">' + project.role + '</span>' +
+                  '<span class="project-year">' + project.year + '</span>' +
+                '</div>' +
+                '<h3>' + project.title + '</h3>' +
+                '<p class="project-summary">' + project.summary + '</p>' +
+                '<div class="project-tags">' + tagsHtml + '</div>' +
+              '</div>' +
+              '<button type="button" class="project-details-btn" data-id="' + project.id + '">' +
+                'View Details &amp; Contributions &rarr;' +
+              '</button>' +
+            '</article>'
+          );
+        }).join('');
+
+        projectsGrid.querySelectorAll('.project-details-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            openProjectModal(btn.getAttribute('data-id'));
+          });
+        });
+
+        // Observe newly rendered project cards for scroll reveal
+        projectsGrid.querySelectorAll('.reveal').forEach(function (el) {
+          revealObserver.observe(el);
+        });
+      }
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filterButtons.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          renderProjects(btn.getAttribute('data-filter'));
+        });
+      });
+
+      /* =========================================
+         PROJECT DETAIL MODAL
+         ========================================= */
+      const modal = document.getElementById('projectModal');
+      const modalCloseBtn = document.getElementById('modalCloseBtn');
+      const modalEvolutionWrapper = document.getElementById('modalEvolutionWrapper');
+
+      function openProjectModal(projectId) {
+        const project = PROJECTS.find(function (p) { return p.id === projectId; });
+        if (!project) return;
+
+        document.getElementById('modalRole').textContent = project.role;
+        document.getElementById('modalTitle').textContent = project.title;
+        document.getElementById('modalYear').textContent = project.year;
+        document.getElementById('modalOverview').textContent = project.overview;
+
+        document.getElementById('modalTags').innerHTML = project.tags.map(function (t) {
+          return '<span class="tag">' + t + '</span>';
+        }).join('');
+
+        if (project.evolution) {
+          document.getElementById('modalEvolution').textContent = project.evolution;
+          modalEvolutionWrapper.style.display = 'block';
+        } else {
+          modalEvolutionWrapper.style.display = 'none';
+        }
+
+        document.getElementById('modalContributions').innerHTML = project.contributions.map(function (c) {
+          return '<li>' + c + '</li>';
+        }).join('');
+
+        modal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        modalCloseBtn.focus();
+      }
+
+      function closeProjectModal() {
+        modal.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      modalCloseBtn.addEventListener('click', closeProjectModal);
+      modal.addEventListener('click', function (e) {
+        if (e.target === modal) closeProjectModal();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modal.classList.contains('open')) {
+          closeProjectModal();
+        }
+      });
+
+      /* =========================================
+         COPY EMAIL & TOAST
+         ========================================= */
+      const toast = document.getElementById('toast');
+      let toastTimer;
+
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove('show');
+        }, 2600);
+      }
+
+      document.getElementById('copyEmailBtn').addEventListener('click', function () {
+        const email = document.getElementById('emailText').textContent.trim();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () {
+            showToast('Email copied to clipboard!');
+          });
+        } else {
+          const tempInput = document.createElement('input');
+          tempInput.value = email;
+          document.body.appendChild(tempInput);
+          tempInput.select();
+          try {
+            document.execCommand('copy');
+            showToast('Email copied to clipboard!');
+          } catch (err) {
+            showToast('Could not copy automatically.');
+          }
+          document.body.removeChild(tempInput);
+        }
+      });
+
+      /* =========================================
+         CONTACT FORM VALIDATION & FEEDBACK
+         ========================================= */
+      const contactForm = document.getElementById('contactForm');
+      const formFeedback = document.getElementById('formFeedback');
+
+      // Get a free access key at https://web3forms.com (enter your email, they send the key to it)
+      const WEB3FORMS_KEY = '72c875d8-099f-4e90-951f-0c084815d4e3';
+
+      contactForm.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        const name = document.getElementById('contactName').value.trim();
+        const email = document.getElementById('contactEmail').value.trim();
+        const message = document.getElementById('contactMessage').value.trim();
+
+        if (!name || !email || !message) {
+          formFeedback.textContent = 'Please fill in your name, email, and message before sending.';
+          formFeedback.classList.add('show');
+          return;
+        }
+
+        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email)) {
+          formFeedback.textContent = 'Please enter a valid email address.';
+          formFeedback.classList.add('show');
+          return;
+        }
+
+        if (WEB3FORMS_KEY === 'PASTE_YOUR_ACCESS_KEY_HERE') {
+          formFeedback.textContent = 'The form is not connected yet. Please email me directly instead.';
+          formFeedback.classList.add('show');
+          return;
+        }
+
+        const submitBtn = contactForm.querySelector('button[type="submit"]');
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        try {
+          const res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+              access_key: WEB3FORMS_KEY,
+              subject: 'New portfolio message from ' + name,
+              from_name: 'Portfolio Contact Form',
+              name: name,
+              email: email,
+              message: message
+            })
+          });
+          const data = await res.json();
+          if (!res.ok || !data.success) throw new Error(data.message || 'Request failed');
+
+          formFeedback.textContent = 'Thank you, ' + name + '! Your message was sent. I will reply to ' + email + ' soon.';
+          formFeedback.classList.add('show');
+          contactForm.reset();
+          showToast('Message sent!');
+        } catch (err) {
+          formFeedback.textContent = 'Sorry, your message could not be sent. Please try again or email me directly.';
+          formFeedback.classList.add('show');
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Send Message';
+        }
+      });
+
+      // Initial render & scroll reveal setup
+      renderProjects('all');
+      observeReveals();
+    })();
+    /* =========================================
+      COFFEE POUR INTRO
+      ========================================= */
+    (function () {
+      var intro = document.getElementById('coffeeIntro');
+      if (!intro) return;
+      var done = false, timer;
+
+      function dismiss() {
+        if (done) return;
+        done = true;
+        clearTimeout(timer);
+        intro.classList.add('hide');
+        document.body.style.overflow = '';
+        setTimeout(function () { intro.remove(); }, 700);
+      }
+
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        dismiss();
+        return;
+      }
+      if (!(window.CSS && CSS.registerProperty)) intro.classList.add('no-wave');
+
+      document.body.style.overflow = 'hidden';
+      timer = setTimeout(dismiss, 4500);
+      intro.addEventListener('click', dismiss); // click anywhere, or the Skip button
+    })();
+  </script>
+</body>
+</html>
